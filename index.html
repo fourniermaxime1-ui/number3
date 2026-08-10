@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=syne:700,800|dm-sans:400,500,600" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #060d1f; padding: 20px; min-height: unset; font-family: 'DM Sans', sans-serif; }
+  .card {
+    width: 100%;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .card:hover { transform: translateY(-4px); }
+  .dot-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #0891B2; flex-shrink: 0; }
+  .date { font-size: 10px; color: rgba(255,255,255,0.4); letter-spacing: 0.5px; }
+  .action { font-family: 'Syne', sans-serif; font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.75); margin-bottom: 10px; line-height: 1.4; }
+  .metric { font-family: 'Syne', sans-serif; font-size: 32px; font-weight: 800; color: #0891B2; line-height: 1; margin-bottom: 6px; }
+  .sub { font-size: 11px; color: rgba(255,255,255,0.4); line-height: 1.4; }
+  .tag { font-size: 10px; color: rgba(8,145,178,0.7); margin-top: 8px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="dot-row">
+    <div class="dot"></div>
+    <span class="date">Jan 2026</span>
+  </div>
+  <div class="action">AI-powered inbox · Sales · Service · Retention</div>
+  <div class="metric">42%</div>
+  <div class="sub">Emails via AI</div>
+  <div class="tag">Human in the loop</div>
+</div>
+</body>
+</html>
